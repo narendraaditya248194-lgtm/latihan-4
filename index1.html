@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In</title>
+  <link rel="stylesheet" href="style1.css"> 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>Sign in</h2>
+    <p>Need an account? <a href="#">Sign up</a></p>
+
+    <div class="btn-social">
+      <button><img src="https://img.icons8.com/color/48/google-logo.png" alt="google">Use Google</button>
+      <button><img src="https://img.icons8.com/ios-filled/50/mac-os.png" alt="apple">Use Apple</button>
+    </div>
+
+    <div class="divider">OR</div>
+
+    <form>
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="email@email.com" required>
+
+      <div class="password-label">
+        <label for="password">Password</label>
+        <a href="#">Forgot Password?</a>
+      </div>
+
+      <div class="password-container">
+        <input type="password" id="password" placeholder="Enter Password" required>
+        <i class="fa-solid fa-eye" id="togglePassword"></i>
+      </div>
+
+      <div class="remember">
+        <input type="checkbox" id="remember">
+        <label for="remember">Remember me</label>
+      </div>
+
+      <button type="submit" class="login-btn">Sign In</button>
+    </form>
+  </div>
+</body>
+</html>
